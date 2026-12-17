@@ -1,0 +1,83 @@
+:root {
+  --cor-principal: #7ca2f4;
+  --cor-fundo: #f3f7ff;
+  --cor-preta: #121214;
+}
+body {
+  font-family: "Archivo", sans-serif;
+  color: var(--cor-preta);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.frete {
+  background-color: white;
+  text-align: center;
+  padding: 8px;
+}
+header {
+  background-color: var(--cor-preta);
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.2)),
+    url("fundo2.png");
+  background-size: cover;
+  background-position: right;
+  color: white;
+  text-align: left;
+  padding: 96px 10%;
+}
+header h1 {
+  margin: 16px 0;
+}
+header p {
+  max-width: 400px;
+}
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+section {
+  text-align: center;
+  padding: 48px 16px;
+}
+.produtos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  padding: 0 16px 48px;
+}
+.card {
+  background-color: var(--cor-fundo);
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+}
+.preco {
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.card button {
+  background-color: var(--cor-principal);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+@media (max-width: 800px) {
+  .produtos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .produtos {
+    grid-template-columns: 1fr;
+  }
+}
